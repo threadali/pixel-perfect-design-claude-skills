@@ -1,0 +1,12 @@
+{
+  "name": "pixel-perfect-design",
+  "description": "Design interfaces that look hand made with Claude design skills for UI, UX, design systems, accessibility and diagrams.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "homepage": "https://github.com/threadali/pixel-perfect-design-claude-skills",
+  "repository": "https://github.com/threadali/pixel-perfect-design-claude-skills",
+  "license": "MIT"
+}
