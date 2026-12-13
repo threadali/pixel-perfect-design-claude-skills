@@ -1,6 +1,6 @@
-# Pixel Perfect · Claude Design Skills
+# Pixel Perfect · Claude Design Skills and Agents
 
-Design interfaces that look hand made with Claude design skills for UI, UX, design systems, accessibility and diagrams.
+Design interfaces that look hand made with Claude design skills and agents for UI, UX, design systems, accessibility and diagrams.
 
 Work in progress. Not ready to install yet.
 
