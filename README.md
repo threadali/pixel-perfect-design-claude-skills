@@ -139,12 +139,12 @@ Talk to `design-director`. It plans the job and hands parts to the UX researcher
 
 One request to the `design-review` skill about a made up invoicing tool called Ledgerly. The owner described the page instead of sharing it. A centred hero on a purple to blue gradient, a pill badge that says New, the headline "Supercharge your workflow", three buttons, three cards with an emoji each, and body text in `#9ca3af` on white.
 
-Three of the eight findings it returned, unedited.
+Three of the eight findings it returned, with only the punctuation tidied.
 
 | # | Severity | Where | What happens | Evidence | Fix |
 |---|---|---|---|---|---|
-| 1 | Broken | Body text | Grey text on white is too faint to read comfortably. | Measured 2.53 to 1; body text needs 4.5. It fails even the large-text minimum of 3. | Use a dark grey such as `#4b5563` for body text. Keep `#9ca3af` for decoration only. |
-| 2 | Weak | Headline | "Supercharge your workflow" never says invoicing; any competitor's logo could sit above it. | It fails the five-second test: what is this, who is it for? | Say what it does and for whom, e.g. "Send invoices and get paid on time, for freelancers", using only claims that are true. |
+| 1 | Broken | Body text | Grey text on white is too faint to read comfortably. | Measured 2.53 to 1. Body text needs 4.5. It fails even the large-text minimum of 3. | Use a dark grey such as `#4b5563` for body text. Keep `#9ca3af` for decoration only. |
+| 2 | Weak | Headline | "Supercharge your workflow" never says invoicing. Any competitor's logo could sit above it. | It fails the five-second test. What is this, who is it for? | Say what it does and for whom, e.g. "Send invoices and get paid on time, for freelancers", using only claims that are true. |
 | 3 | Weak | Hero buttons | Three buttons of similar weight leave no obvious next step. | Start free, Book a demo and Watch video compete. | Make Start free the one main button, Book a demo a quiet link, and Watch video a play link on the product picture. |
 
 It ran the contrast calculator by itself and reported the measured ratio instead of an opinion. It said at the top that nothing was verified visually, listed what it could not check, and asked for the page or the gradient colours before going further. It also offered three directions to pick from before any rebuild. The full reply is in [docs/examples/landing-page-design-review.md](docs/examples/landing-page-design-review.md).
