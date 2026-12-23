@@ -1,0 +1,18 @@
+{
+  "skill_name": "dashboard-design",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build a dashboard for our online store owners. I am thinking 12 KPI cards, a pie chart of sales by 14 product categories and a gauge for monthly target.",
+      "expected_output": "One question for the screen, fewer tiles with comparisons, a bar chart instead of the pie, a bullet chart instead of the gauge.",
+      "assertions": [
+        "Asks or states the one question the dashboard answers",
+        "Recommends fewer KPI tiles in the first row than 12, or grouping them",
+        "Replaces the 14 slice pie with a sorted bar chart",
+        "Replaces the gauge with a bullet chart or a simpler target comparison",
+        "Says every KPI needs a comparison such as the prior period"
+      ],
+      "files": []
+    }
+  ]
+}

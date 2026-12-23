@@ -1,0 +1,18 @@
+{
+  "skill_name": "landing-page-design",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Design a landing page for Brightside Solar. We install home solar panels in Arizona, 1,200 installs since 2014, average bill drops 68 percent. We have install photos but no reviews collected yet.",
+      "expected_output": "A first screen in words, a hero type, section order by visitor questions, real material used, and placeholders for what is missing.",
+      "assertions": [
+        "Writes a specific headline that uses the business's own facts rather than a generic slogan",
+        "Gives one main call to action for the hero",
+        "Orders the sections by the questions a visitor has",
+        "Does not invent reviews or testimonials and marks them as needed from the owner",
+        "Uses the real install photos rather than suggesting stock art or abstract illustrations"
+      ],
+      "files": []
+    }
+  ]
+}

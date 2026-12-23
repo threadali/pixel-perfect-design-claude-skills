@@ -1,0 +1,18 @@
+{
+  "skill_name": "app-ui-design",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Design the settings area and the client list for our invoicing SaaS. The client list has 800 rows. Staff use it all day on desktop.",
+      "expected_output": "A shell, a table pattern with filters and row actions, grouped settings, dense sizes, states and a save model.",
+      "assertions": [
+        "Proposes a left sidebar shell with labelled navigation",
+        "Designs the client list as a table with sort, filters and row actions",
+        "Groups settings under headings",
+        "Uses dense desktop sizes such as 14px body text or 40px rows",
+        "Covers loading, empty and error states or points to them explicitly"
+      ],
+      "files": []
+    }
+  ]
+}

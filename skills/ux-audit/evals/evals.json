@@ -1,0 +1,18 @@
+{
+  "skill_name": "ux-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Do a UX audit of our appointment booking flow. Users pick a service, pick a time, enter details, pay. About 60 percent drop at the details step. I can send screenshots later.",
+      "expected_output": "The audit method, a findings table marked to verify, the 0 to 4 severity scale and a retest plan.",
+      "assertions": [
+        "Uses the ten usability heuristics or names specific ones",
+        "Shows the 0 to 4 severity scale",
+        "Produces a findings table with rows marked to verify since no screens were seen",
+        "Focuses on the details step where the drop happens",
+        "Says one reviewer misses problems or recommends a usability test with real users"
+      ],
+      "files": []
+    }
+  ]
+}

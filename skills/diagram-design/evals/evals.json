@@ -1,0 +1,18 @@
+{
+  "skill_name": "diagram-design",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Draw a diagram of our password reset flow: user asks for a reset, we email a link that expires in 30 minutes, they set a new password, then they are signed in.",
+      "expected_output": "A Mermaid flowchart with labelled arrows, the unhappy paths, and a short text summary.",
+      "assertions": [
+        "Provides the diagram as Mermaid source",
+        "Includes the expired link path or another unhappy path",
+        "Labels the arrows or decisions",
+        "Adds a short text summary of the diagram",
+        "Notes anything assumed that the description did not state"
+      ],
+      "files": []
+    }
+  ]
+}

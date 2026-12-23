@@ -1,0 +1,18 @@
+{
+  "skill_name": "responsive-layout",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our pricing page looks fine on my laptop but on phones the 5 column comparison table scrolls sideways and the buttons are tiny. Fix the layout.",
+      "expected_output": "A mobile first plan, a decision for the table on small screens, target sizes, and a check at several widths.",
+      "assertions": [
+        "Gives a specific plan for the comparison table on phones, such as labelled cards or a frozen first column",
+        "States a touch target size of about 44px for buttons",
+        "Says the page must reflow at 320px with no horizontal scrolling",
+        "Recommends checking at several widths including a small phone and a wide screen",
+        "States what was and was not actually rendered"
+      ],
+      "files": []
+    }
+  ]
+}

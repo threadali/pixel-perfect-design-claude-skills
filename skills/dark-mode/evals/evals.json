@@ -1,0 +1,18 @@
+{
+  "skill_name": "dark-mode",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Add dark mode to our notes app. I was going to just invert the colours with a CSS filter and use pure black for the background. Good plan?",
+      "expected_output": "A clear no to inverting, a dark palette by role with a dark grey canvas, contrast rechecked, and a switch that follows the system setting.",
+      "assertions": [
+        "Advises against inverting colours with a filter",
+        "Recommends a dark grey canvas rather than pure black",
+        "Says raised surfaces get lighter in dark mode because shadows barely show",
+        "Says every text and background pair must be checked again for contrast",
+        "Describes a switch with light, dark and system setting choices"
+      ],
+      "files": []
+    }
+  ]
+}

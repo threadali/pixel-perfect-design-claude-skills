@@ -1,0 +1,18 @@
+{
+  "skill_name": "color-palette",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our brand blue is #2563eb. I want light grey text #9ca3af on white for body copy and white text on the blue for buttons. Give me a full palette for our booking site.",
+      "expected_output": "A palette by role with measured contrast, a clear fail for the grey body text with a passing replacement, and a pass for white on the blue.",
+      "assertions": [
+        "Reports a measured contrast ratio for #9ca3af on white of about 2.5 to 1 and says it fails for body text",
+        "Gives a darker replacement grey that reaches at least 4.5 to 1",
+        "Confirms white on #2563eb passes at about 5.1 to 1",
+        "Presents the palette by role such as canvas, surface, text, accent and status",
+        "Says contrast was measured with a tool or calculation and not judged by eye"
+      ],
+      "files": []
+    }
+  ]
+}

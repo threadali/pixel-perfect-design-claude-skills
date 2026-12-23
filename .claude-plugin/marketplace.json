@@ -1,0 +1,47 @@
+{
+  "name": "pixel-perfect-design",
+  "owner": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "metadata": {
+    "description": "Claude design skills and agents by Rank Arrow"
+  },
+  "plugins": [
+    {
+      "name": "pixel-perfect-design",
+      "source": "./",
+      "description": "Claude design skills and agents for UI and UX that looks hand made. Design direction, colour palettes with WCAG contrast checks, typography, design tokens and design systems, dark mode, responsive layout, landing pages, SaaS app UI, dashboards, mobile UI, UI states, motion, design review, UX audits, accessibility audits and diagrams. Install once and ask Claude Code in plain words.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Ali Sheikh",
+        "url": "https://rankarrow.com"
+      },
+      "homepage": "https://github.com/threadali/pixel-perfect-design-claude-skills",
+      "license": "MIT",
+      "category": "design",
+      "keywords": [
+        "claude skills",
+        "claude design skills",
+        "claude code design",
+        "ui design",
+        "ux design",
+        "frontend design",
+        "web design",
+        "design system",
+        "design tokens",
+        "color palette",
+        "contrast checker",
+        "typography",
+        "dark mode",
+        "responsive design",
+        "landing page design",
+        "dashboard design",
+        "design review",
+        "ux audit",
+        "accessibility audit",
+        "wcag"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "skill_name": "accessibility-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Check this for accessibility: <div class='btn' onclick='submit()'><img src='arrow.png'></div> and our inputs use placeholder text only with outline none on focus. Text is #999 on white.",
+      "expected_output": "Each failure with who it blocks, the WCAG criterion and a fix, with measured contrast.",
+      "assertions": [
+        "Says the div button cannot be reached or used by keyboard and should be a real button element",
+        "Says the image button has no accessible name",
+        "Says placeholder only inputs need visible labels",
+        "Says removing the focus outline fails the focus visible requirement",
+        "Reports that #999 on white is about 2.8 to 1 and fails the 4.5 to 1 requirement"
+      ],
+      "files": []
+    }
+  ]
+}

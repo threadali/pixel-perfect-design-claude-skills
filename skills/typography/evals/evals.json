@@ -1,0 +1,18 @@
+{
+  "skill_name": "typography",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Pick fonts and heading sizes for our law firm blog. Articles are long, around 2,000 words. Right now we use Inter at 14px with lines that run the full width of the screen.",
+      "expected_output": "A face choice with reasons, a body size of 16 to 18px, a scale with fluid heading sizes, and a line length limit.",
+      "assertions": [
+        "Recommends a body size of at least 16px for long articles",
+        "Limits line length to roughly 50 to 75 characters",
+        "Gives a type scale with specific sizes for headings and body",
+        "Sets a body line height of about 1.5",
+        "Mentions font loading, licence or fallback as something to check"
+      ],
+      "files": []
+    }
+  ]
+}

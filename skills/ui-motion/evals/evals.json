@@ -1,0 +1,18 @@
+{
+  "skill_name": "ui-motion",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I want every section on our homepage to fade and slide in on scroll, cards to scale up on hover, and a bounce when the menu opens. Use transition all 0.5s.",
+      "expected_output": "A decision per moment, most removed, specific durations and easing for what stays, and reduced motion support.",
+      "assertions": [
+        "Advises against animating every section on scroll",
+        "Rejects transition all and names specific properties such as transform and opacity",
+        "Gives durations well under 500ms for hover and menu",
+        "Advises against bounce for the menu",
+        "Includes prefers-reduced-motion support"
+      ],
+      "files": []
+    }
+  ]
+}

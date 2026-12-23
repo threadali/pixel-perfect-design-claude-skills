@@ -1,0 +1,18 @@
+{
+  "skill_name": "mobile-ui-design",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We are building a food delivery app for iOS and Android. On first launch I want to ask for location, notifications and camera permission all at once, then show a 7 screen tutorial.",
+      "expected_output": "Permissions asked in context, notifications after an order, short skippable onboarding, platform sizes and navigation.",
+      "assertions": [
+        "Advises against asking for all permissions at first launch",
+        "Says to ask for notifications after a relevant action such as placing an order",
+        "Recommends shorter onboarding that can be skipped",
+        "Gives platform touch target sizes of 44pt for iOS and 48dp for Android",
+        "Proposes bottom navigation with a small number of destinations"
+      ],
+      "files": []
+    }
+  ]
+}

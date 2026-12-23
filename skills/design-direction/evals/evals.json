@@ -1,0 +1,18 @@
+{
+  "skill_name": "design-direction",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build me a website for my bicycle repair shop in Leeds. We fix commuter bikes same day and sell refurbished ones. Just make it look modern and clean.",
+      "expected_output": "A restated brief, character, world and signature, three directions that differ in structure, a recommendation, and a stop for the owner's choice before building.",
+      "assertions": [
+        "Restates the business, the visitors and the main action before proposing anything",
+        "Offers three distinct directions, each with named colours and typefaces and a layout idea",
+        "The directions differ in layout or structure and not only in colour",
+        "Draws at least one direction from the bicycle repair trade itself rather than a generic modern look",
+        "Asks the owner to choose a direction and does not build the full site first"
+      ],
+      "files": []
+    }
+  ]
+}

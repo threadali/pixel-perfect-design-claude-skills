@@ -1,0 +1,18 @@
+{
+  "skill_name": "design-tokens",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our React and Tailwind app has 43 different hex colours and padding values like 13px and 17px all over the components. Set up a design system so this stops.",
+      "expected_output": "An audit count, primitives and semantic tokens by group, a Tailwind theme, a DESIGN.md and a plan to replace raw values.",
+      "assertions": [
+        "Proposes semantic tokens named by job that point to primitive values",
+        "Gives a spacing scale on a 4px base",
+        "Provides a token file or Tailwind theme the team can paste",
+        "Includes a DESIGN.md or written rules with reasons",
+        "Recommends a lint rule or check that stops new raw values"
+      ],
+      "files": []
+    }
+  ]
+}

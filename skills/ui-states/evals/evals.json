@@ -1,0 +1,18 @@
+{
+  "skill_name": "ui-states",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Here is my team members card grid. It shows avatar, name, role and email. It looks great with my 6 test users. Anything I should check before shipping?",
+      "expected_output": "A stress test list with the realistic worst cases, the states to design, and a results table with fixes.",
+      "assertions": [
+        "Names a very long unbroken email or name as a case to test",
+        "Names a missing avatar as a case to test",
+        "Covers zero members and a very large number of members",
+        "Covers loading and error states",
+        "Gives a fix or a decision for each case, such as truncate or wrap"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "skill_name": "design-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Review my SaaS landing page. The hero is centred with a purple to blue gradient background, a pill badge that says New, headline 'Supercharge your workflow', three buttons, and below it three cards each with an emoji, a bold title and one line. I cannot share screenshots right now.",
+      "expected_output": "A statement that nothing was verified visually, the generated habits named with fixes, a severity table, and what could not be checked.",
+      "assertions": [
+        "States that nothing was verified visually or that screenshots are needed",
+        "Identifies the gradient, the pill badge, the hype headline and the three identical cards as generic habits",
+        "Flags three buttons in the hero and recommends one main action",
+        "Gives findings in a table with a severity for each",
+        "Lists what could not be checked, such as contrast or the phone layout"
+      ],
+      "files": []
+    }
+  ]
+}
